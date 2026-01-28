@@ -1,0 +1,5 @@
+{
+  "name": "CPM Account Manager",
+  "description": "A sophisticated management dashboard for Car Parking Multiplayer accounts, allowing users to view stats, manage ranks, and configure account settings with a modern UI.",
+  "requestFramePermissions": []
+}
